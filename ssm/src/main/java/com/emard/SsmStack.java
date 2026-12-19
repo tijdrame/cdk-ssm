@@ -14,7 +14,7 @@ public class SsmStack extends Stack {
         super(scope, id, props);
 
         StringParameter ssmParameter = StringParameter.Builder.create(this, "mySsmParameter")
-                .parameterName("demoVPCID")
+                .parameterName("/vpc/demoVPCID")
                 .stringValue("vpc-07573ed34a1497ba8")
                 .build();
 
